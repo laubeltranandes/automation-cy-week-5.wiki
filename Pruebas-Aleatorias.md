@@ -16,5 +16,12 @@ Para visualizar la información se puede ingresar al siguiente link https://mock
 
 ![image](https://user-images.githubusercontent.com/111259182/204168288-7e2d63de-7f59-44cb-be82-ae14be213225.png)
 
+## Pruebas con Faker
+
+Para las pruebas aleatorias se hace uso de la librería de Faker instalada como paquete para ello es necesario realiza una instalación local utilizando las librerias npm.
+
+![image](https://user-images.githubusercontent.com/111259182/204168641-3b065593-bd69-4e62-9c33-5955e010cc17.png)
+
+
 
 

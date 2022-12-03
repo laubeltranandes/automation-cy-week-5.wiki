@@ -1,6 +1,6 @@
 Welcome to the automation-cy-week-5 wiki!
 
-##Inventario de pruebas manuales
+# Inventario de pruebas manuales
 
 [Inventario-pruebas-exploratorias-manuales.xlsx](https://github.com/laubeltranandes/automation-cy-week-5/files/10146782/Inventario-pruebas-exploratorias-manuales.xlsx)
 

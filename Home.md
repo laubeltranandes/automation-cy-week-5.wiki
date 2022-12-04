@@ -14,5 +14,7 @@ Y con las siguientes credenciales:
 [ca.escobar2434@uniandes.edu.co](mailto:ca.escobar2434@uniandes.edu.co) 
 [ac.cardenasc1@uniandes.edu.co](mailto:ac.cardenasc1@uniandes.edu.co) 
 [df.henaot1@uniandes.edu.co](mailto:df.henaot1@uniandes.edu.co)
+[da.buitragoc1@uniandes.edu.co] (mailto: da.buitragoc1@uniandes.edu.co)
+[la.beltranb1@uniandes.edu.co] (mailto: la.beltranb1@uniandes.edu.co)
 
 Nota: se debe usar la contraseña: C@rr7412 

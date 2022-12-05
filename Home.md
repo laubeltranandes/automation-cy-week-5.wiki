@@ -1,4 +1,7 @@
 Welcome to the automation-cy-week-5 wiki!
+# Estrategia de pruebas
+
+https://uniandes-my.sharepoint.com/:w:/g/personal/la_beltranb1_uniandes_edu_co/EfNvbccItS9Mrwc589gWGdYB3yo07NCToAQFFRPUmoedWA?e=GkjyLk
 
 # Inventario de pruebas exploratorias manuales.
 
